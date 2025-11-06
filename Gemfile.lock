@@ -5,7 +5,9 @@ GEM
       eventmachine
       mqtt (>= 0.0.8)
     eventmachine (1.0.0.beta.4)
-    mqtt (0.0.8)
+    logger (1.7.0)
+    mqtt (0.7.0)
+      logger
     radiodns (0.1.3)
 
 PLATFORMS
